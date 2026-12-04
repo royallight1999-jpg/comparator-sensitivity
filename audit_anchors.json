@@ -1,0 +1,552 @@
+[
+  {
+    "signal": "varenicline -> neuropsychiatric events",
+    "analysis": "1 crude",
+    "a": 15688,
+    "ror": 7.958607588487705,
+    "ror_lo": 7.820374227553228,
+    "ror_hi": 8.099284369841618,
+    "ic025": 2.6441268419831676,
+    "signal_present": true
+  },
+  {
+    "signal": "varenicline -> neuropsychiatric events",
+    "analysis": "2 crude + HCP",
+    "a": 4421,
+    "ror": 7.670949128174051,
+    "ror_lo": 7.421822924683801,
+    "ror_hi": 7.9284376795531255,
+    "ic025": 2.540706152067889,
+    "signal_present": true
+  },
+  {
+    "signal": "varenicline -> neuropsychiatric events",
+    "analysis": "3 indication-matched",
+    "a": 15688,
+    "ror": 1.9148917732424957,
+    "ror_lo": 1.8733151044011718,
+    "ror_hi": 1.9573912016280521,
+    "ic025": 0.49929721946724603,
+    "signal_present": true
+  },
+  {
+    "signal": "varenicline -> neuropsychiatric events",
+    "analysis": "4 matched + HCP",
+    "a": 4421,
+    "ror": 1.1858570584027222,
+    "ror_lo": 1.141982148973305,
+    "ror_hi": 1.2314176401337336,
+    "ic025": 0.09232608216107169,
+    "signal_present": true
+  },
+  {
+    "signal": "varenicline -> neuropsychiatric events",
+    "analysis": "5 matched + HCP + spont",
+    "a": 1089,
+    "ror": 0.798199571785643,
+    "ror_lo": 0.7459630027511582,
+    "ror_hi": 0.8540940422635386,
+    "ic025": -0.3608292580914888,
+    "signal_present": false
+  },
+  {
+    "signal": "varenicline -> suicidality",
+    "analysis": "1 crude",
+    "a": 7617,
+    "ror": 8.445680179610749,
+    "ror_lo": 8.246430627298096,
+    "ror_hi": 8.649743982584209,
+    "ic025": 2.8252033014259084,
+    "signal_present": true
+  },
+  {
+    "signal": "varenicline -> suicidality",
+    "analysis": "2 crude + HCP",
+    "a": 1976,
+    "ror": 5.816413603141512,
+    "ror_lo": 5.552748675549507,
+    "ror_hi": 6.092598311134926,
+    "ic025": 2.2569894815687532,
+    "signal_present": true
+  },
+  {
+    "signal": "varenicline -> suicidality",
+    "analysis": "3 indication-matched",
+    "a": 7617,
+    "ror": 10.285526352472457,
+    "ror_lo": 9.45656081685092,
+    "ror_hi": 11.187159306255548,
+    "ic025": 0.6377979295285766,
+    "signal_present": true
+  },
+  {
+    "signal": "varenicline -> suicidality",
+    "analysis": "4 matched + HCP",
+    "a": 1976,
+    "ror": 3.2495621580570666,
+    "ror_lo": 2.8815859183270645,
+    "ror_hi": 3.6645286721858428,
+    "ic025": 0.2679667104772935,
+    "signal_present": true
+  },
+  {
+    "signal": "varenicline -> suicidality",
+    "analysis": "5 matched + HCP + spont",
+    "a": 529,
+    "ror": 2.4596559271481873,
+    "ror_lo": 2.09533084564873,
+    "ror_hi": 2.8873279332086157,
+    "ic025": 0.29513277794765147,
+    "signal_present": true
+  },
+  {
+    "signal": "semaglutide -> suicidality",
+    "analysis": "1 crude",
+    "a": 996,
+    "ror": 0.7544015425576912,
+    "ror_lo": 0.7086880724428917,
+    "ror_hi": 0.8030637307773874,
+    "ic025": -0.5191198822897527,
+    "signal_present": false
+  },
+  {
+    "signal": "semaglutide -> suicidality",
+    "analysis": "2 crude + HCP",
+    "a": 523,
+    "ror": 0.9315299585929319,
+    "ror_lo": 0.8543431133064832,
+    "ror_hi": 1.0156903593426139,
+    "ic025": -0.27211672331735637,
+    "signal_present": false
+  },
+  {
+    "signal": "semaglutide -> suicidality",
+    "analysis": "3 indication-matched",
+    "a": 996,
+    "ror": 0.7990120248438557,
+    "ror_lo": 0.7483435485598294,
+    "ror_hi": 0.8531111373562368,
+    "ic025": -0.4081364932386879,
+    "signal_present": false
+  },
+  {
+    "signal": "semaglutide -> suicidality",
+    "analysis": "4 matched + HCP",
+    "a": 523,
+    "ror": 0.7803828764683554,
+    "ror_lo": 0.7137561835209489,
+    "ror_hi": 0.8532289428034779,
+    "ic025": -0.49202829178599816,
+    "signal_present": false
+  },
+  {
+    "signal": "semaglutide -> suicidality",
+    "analysis": "5 matched + HCP + spont",
+    "a": 495,
+    "ror": 0.7583119459769866,
+    "ror_lo": 0.6912751025577881,
+    "ror_hi": 0.8318497299898533,
+    "ic025": -0.525867219804987,
+    "signal_present": false
+  },
+  {
+    "signal": "liraglutide -> suicidality",
+    "analysis": "1 crude",
+    "a": 271,
+    "ror": 0.44037529815109766,
+    "ror_lo": 0.39079728935975533,
+    "ror_hi": 0.496242958950368,
+    "ic025": -1.3764014226306052,
+    "signal_present": false
+  },
+  {
+    "signal": "liraglutide -> suicidality",
+    "analysis": "2 crude + HCP",
+    "a": 172,
+    "ror": 0.5320098482607761,
+    "ror_lo": 0.4578237840744552,
+    "ror_hi": 0.6182170706107846,
+    "ic025": -1.1631946047468957,
+    "signal_present": false
+  },
+  {
+    "signal": "liraglutide -> suicidality",
+    "analysis": "3 indication-matched",
+    "a": 271,
+    "ror": 0.4642324333347703,
+    "ror_lo": 0.41131598918810897,
+    "ror_hi": 0.5239566606329058,
+    "ic025": -1.2622196785894166,
+    "signal_present": false
+  },
+  {
+    "signal": "liraglutide -> suicidality",
+    "analysis": "4 matched + HCP",
+    "a": 172,
+    "ror": 0.44476979659986815,
+    "ror_lo": 0.382141064510435,
+    "ror_hi": 0.5176626914485561,
+    "ic025": -1.3736876559716649,
+    "signal_present": false
+  },
+  {
+    "signal": "liraglutide -> suicidality",
+    "analysis": "5 matched + HCP + spont",
+    "a": 144,
+    "ror": 0.4960161919355902,
+    "ror_lo": 0.42005693021705987,
+    "ror_hi": 0.5857112333205641,
+    "ic025": -1.2492654864595336,
+    "signal_present": false
+  },
+  {
+    "signal": "isotretinoin -> depression",
+    "analysis": "1 crude",
+    "a": 7345,
+    "ror": 10.231418963331658,
+    "ror_lo": 9.981349898821438,
+    "ror_hi": 10.487753166090606,
+    "ic025": 3.0434307394193683,
+    "signal_present": true
+  },
+  {
+    "signal": "isotretinoin -> depression",
+    "analysis": "2 crude + HCP",
+    "a": 3080,
+    "ror": 9.182651781741086,
+    "ror_lo": 8.843947542091875,
+    "ror_hi": 9.534327667978017,
+    "ic025": 2.8810425766773804,
+    "signal_present": true
+  },
+  {
+    "signal": "isotretinoin -> depression",
+    "analysis": "3 indication-matched",
+    "a": 7345,
+    "ror": 4.0972839493473705,
+    "ror_lo": 3.9249343535291366,
+    "ror_hi": 4.277201667458402,
+    "ic025": 0.8072115183576574,
+    "signal_present": true
+  },
+  {
+    "signal": "isotretinoin -> depression",
+    "analysis": "4 matched + HCP",
+    "a": 3080,
+    "ror": 3.150704907139872,
+    "ror_lo": 2.970696914122001,
+    "ror_hi": 3.341620400480743,
+    "ic025": 0.7178251737152676,
+    "signal_present": true
+  },
+  {
+    "signal": "isotretinoin -> depression",
+    "analysis": "5 matched + HCP + spont",
+    "a": 1496,
+    "ror": 2.841883130005023,
+    "ror_lo": 2.6401801005729304,
+    "ror_hi": 3.0589957567116555,
+    "ic025": 0.7621431981475025,
+    "signal_present": true
+  },
+  {
+    "signal": "isotretinoin -> suicidality",
+    "analysis": "1 crude",
+    "a": 3214,
+    "ror": 4.971396744246351,
+    "ror_lo": 4.796586729072611,
+    "ror_hi": 5.152577652542868,
+    "ic025": 2.113463286381809,
+    "signal_present": true
+  },
+  {
+    "signal": "isotretinoin -> suicidality",
+    "analysis": "2 crude + HCP",
+    "a": 1759,
+    "ror": 3.524553563546762,
+    "ror_lo": 3.3583414211909077,
+    "ror_hi": 3.6989919321261326,
+    "ic025": 1.6074646197008255,
+    "signal_present": true
+  },
+  {
+    "signal": "isotretinoin -> suicidality",
+    "analysis": "3 indication-matched",
+    "a": 3214,
+    "ror": 5.5756028242047,
+    "ror_lo": 5.185418825135154,
+    "ror_hi": 5.9951467570161325,
+    "ic025": 0.9152618703743041,
+    "signal_present": true
+  },
+  {
+    "signal": "isotretinoin -> suicidality",
+    "analysis": "4 matched + HCP",
+    "a": 1759,
+    "ror": 6.245879347723608,
+    "ror_lo": 5.665392742790281,
+    "ror_hi": 6.885843682411123,
+    "ic025": 0.9920138872398353,
+    "signal_present": true
+  },
+  {
+    "signal": "isotretinoin -> suicidality",
+    "analysis": "5 matched + HCP + spont",
+    "a": 620,
+    "ror": 4.4372646872001065,
+    "ror_lo": 3.905580761855644,
+    "ror_hi": 5.041329089023408,
+    "ic025": 0.9848432337380217,
+    "signal_present": true
+  },
+  {
+    "signal": "clozapine -> agranulocytosis",
+    "analysis": "1 crude",
+    "a": 2356,
+    "ror": 22.950892875991656,
+    "ror_lo": 21.97298046493234,
+    "ror_hi": 23.972327497669152,
+    "ic025": 4.038966201041012,
+    "signal_present": true
+  },
+  {
+    "signal": "clozapine -> agranulocytosis",
+    "analysis": "2 crude + HCP",
+    "a": 2072,
+    "ror": 12.64118864570446,
+    "ror_lo": 12.068230803057057,
+    "ror_hi": 13.241348544295978,
+    "ic025": 3.24232537020385,
+    "signal_present": true
+  },
+  {
+    "signal": "clozapine -> agranulocytosis",
+    "analysis": "3 indication-matched",
+    "a": 2356,
+    "ror": 12.4813228013289,
+    "ror_lo": 11.473183361594964,
+    "ror_hi": 13.578046646795352,
+    "ic025": 1.7247938342167215,
+    "signal_present": true
+  },
+  {
+    "signal": "clozapine -> agranulocytosis",
+    "analysis": "4 matched + HCP",
+    "a": 2072,
+    "ror": 8.547150938001796,
+    "ror_lo": 7.808089209873921,
+    "ror_hi": 9.356167327673834,
+    "ic025": 1.3074559894187738,
+    "signal_present": true
+  },
+  {
+    "signal": "clozapine -> agranulocytosis",
+    "analysis": "5 matched + HCP + spont",
+    "a": 1025,
+    "ror": 9.393253654601942,
+    "ror_lo": 8.34788768003483,
+    "ror_hi": 10.569525801205394,
+    "ic025": 1.5096565718270323,
+    "signal_present": true
+  },
+  {
+    "signal": "clozapine -> myocarditis",
+    "analysis": "1 crude",
+    "a": 2469,
+    "ror": 31.113517738764422,
+    "ror_lo": 29.789706947259305,
+    "ror_hi": 32.49615673609272,
+    "ic025": 4.3837663430338365,
+    "signal_present": true
+  },
+  {
+    "signal": "clozapine -> myocarditis",
+    "analysis": "2 crude + HCP",
+    "a": 2163,
+    "ror": 17.63935541840416,
+    "ror_lo": 16.83803681870606,
+    "ror_hi": 18.478808600247184,
+    "ic025": 3.626431262292955,
+    "signal_present": true
+  },
+  {
+    "signal": "clozapine -> myocarditis",
+    "analysis": "3 indication-matched",
+    "a": 2469,
+    "ror": 16.918878272251963,
+    "ror_lo": 15.420212235054395,
+    "ror_hi": 18.563197291186302,
+    "ic025": 1.8145111358983594,
+    "signal_present": true
+  },
+  {
+    "signal": "clozapine -> myocarditis",
+    "analysis": "4 matched + HCP",
+    "a": 2163,
+    "ror": 12.658670207460602,
+    "ror_lo": 11.413791966329676,
+    "ror_hi": 14.039324695417548,
+    "ic025": 1.4172619601982472,
+    "signal_present": true
+  },
+  {
+    "signal": "clozapine -> myocarditis",
+    "analysis": "5 matched + HCP + spont",
+    "a": 1469,
+    "ror": 14.775945958663815,
+    "ror_lo": 13.144919046558975,
+    "ror_hi": 16.609351354697527,
+    "ic025": 1.6813838837793131,
+    "signal_present": true
+  },
+  {
+    "signal": "lithium -> nephrogenic diabetes insipidus",
+    "analysis": "1 crude",
+    "a": 538,
+    "ror": 376.0955035908132,
+    "ror_lo": 334.9905331992835,
+    "ror_hi": 422.244254099805,
+    "ic025": 5.811156286359464,
+    "signal_present": true
+  },
+  {
+    "signal": "lithium -> nephrogenic diabetes insipidus",
+    "analysis": "2 crude + HCP",
+    "a": 468,
+    "ror": 286.84963610082855,
+    "ror_lo": 253.1337114664635,
+    "ror_hi": 325.0563240055802,
+    "ic025": 5.524120152875926,
+    "signal_present": true
+  },
+  {
+    "signal": "lithium -> nephrogenic diabetes insipidus",
+    "analysis": "3 indication-matched",
+    "a": 538,
+    "ror": 169.0226611527872,
+    "ror_lo": 114.01846740560848,
+    "ror_hi": 250.56169086662052,
+    "ic025": 2.7266829793647958,
+    "signal_present": true
+  },
+  {
+    "signal": "lithium -> nephrogenic diabetes insipidus",
+    "analysis": "4 matched + HCP",
+    "a": 468,
+    "ror": 199.9294517909873,
+    "ror_lo": 124.8419430104472,
+    "ror_hi": 320.1791379528574,
+    "ic025": 2.638645010833365,
+    "signal_present": true
+  },
+  {
+    "signal": "lithium -> nephrogenic diabetes insipidus",
+    "analysis": "5 matched + HCP + spont",
+    "a": 375,
+    "ror": 355.36432820153954,
+    "ror_lo": 176.38944903027073,
+    "ror_hi": 715.9374126536305,
+    "ic025": 2.5922967793102774,
+    "signal_present": true
+  },
+  {
+    "signal": "haloperidol -> tardive dyskinesia",
+    "analysis": "1 crude",
+    "a": 565,
+    "ror": 11.495693566544805,
+    "ror_lo": 10.57043861631287,
+    "ror_hi": 12.50193822344866,
+    "ic025": 3.051314559141879,
+    "signal_present": true
+  },
+  {
+    "signal": "haloperidol -> tardive dyskinesia",
+    "analysis": "2 crude + HCP",
+    "a": 389,
+    "ror": 23.552379313274233,
+    "ror_lo": 21.240544690652115,
+    "ror_hi": 26.115835511528854,
+    "ic025": 3.7350616010791935,
+    "signal_present": true
+  },
+  {
+    "signal": "haloperidol -> tardive dyskinesia",
+    "analysis": "3 indication-matched",
+    "a": 565,
+    "ror": 1.3318955695120411,
+    "ror_lo": 1.2207564372792543,
+    "ror_hi": 1.4531529418263516,
+    "ic025": 0.19473559488502523,
+    "signal_present": true
+  },
+  {
+    "signal": "haloperidol -> tardive dyskinesia",
+    "analysis": "4 matched + HCP",
+    "a": 389,
+    "ror": 1.4514806152653799,
+    "ror_lo": 1.3040441992251854,
+    "ror_hi": 1.6155863257878418,
+    "ic025": 0.25129932514750997,
+    "signal_present": true
+  },
+  {
+    "signal": "haloperidol -> tardive dyskinesia",
+    "analysis": "5 matched + HCP + spont",
+    "a": 296,
+    "ror": 1.9522998860691787,
+    "ror_lo": 1.7211310646132747,
+    "ror_hi": 2.2145174899868176,
+    "ic025": 0.5541742005249437,
+    "signal_present": true
+  },
+  {
+    "signal": "olanzapine -> weight increased",
+    "analysis": "1 crude",
+    "a": 7205,
+    "ror": 6.352641279778152,
+    "ror_lo": 6.200639917761168,
+    "ror_hi": 6.508368775607364,
+    "ic025": 2.4625812309509514,
+    "signal_present": true
+  },
+  {
+    "signal": "olanzapine -> weight increased",
+    "analysis": "2 crude + HCP",
+    "a": 3038,
+    "ror": 5.240687490442381,
+    "ror_lo": 5.050509790128472,
+    "ror_hi": 5.438026360459868,
+    "ic025": 2.172926658868204,
+    "signal_present": true
+  },
+  {
+    "signal": "olanzapine -> weight increased",
+    "analysis": "3 indication-matched",
+    "a": 7205,
+    "ror": 1.1094220185482935,
+    "ror_lo": 1.0777861534457314,
+    "ror_hi": 1.1419864796971007,
+    "ic025": 0.049099104273806295,
+    "signal_present": true
+  },
+  {
+    "signal": "olanzapine -> weight increased",
+    "analysis": "4 matched + HCP",
+    "a": 3038,
+    "ror": 1.2488639016268794,
+    "ror_lo": 1.1915999651129479,
+    "ror_hi": 1.308879733509288,
+    "ic025": 0.11691271581773409,
+    "signal_present": true
+  },
+  {
+    "signal": "olanzapine -> weight increased",
+    "analysis": "5 matched + HCP + spont",
+    "a": 1845,
+    "ror": 1.0802716958238894,
+    "ror_lo": 1.0187064087378441,
+    "ror_hi": 1.1455576668493666,
+    "ic025": -0.025910597546930605,
+    "signal_present": false
+  }
+]

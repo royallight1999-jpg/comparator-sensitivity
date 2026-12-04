@@ -1,0 +1,1859 @@
+{
+  "summary": [
+    {
+      "signal": "varenicline -> neuropsychiatric",
+      "truth": "non-causal",
+      "n_subsets": 3,
+      "n_signal": 3,
+      "n_null": 0,
+      "unanimous": true,
+      "ror_min": 1.0435521193687942,
+      "ror_max": 4.182942993414982,
+      "full_pool_ror": 1.1858570584027222,
+      "full_pool_verdict": "signal"
+    },
+    {
+      "signal": "varenicline -> suicidality",
+      "truth": "non-causal",
+      "n_subsets": 3,
+      "n_signal": 1,
+      "n_null": 2,
+      "unanimous": false,
+      "ror_min": 0.6425291436362919,
+      "ror_max": 3.2495621580570666,
+      "full_pool_ror": 0.7332664087942993,
+      "full_pool_verdict": "null"
+    },
+    {
+      "signal": "semaglutide -> suicidality",
+      "truth": "non-causal",
+      "n_subsets": 15,
+      "n_signal": 7,
+      "n_null": 8,
+      "unanimous": false,
+      "ror_min": 0.591296191272211,
+      "ror_max": 3.0985125306508694,
+      "full_pool_ror": 0.7386672754830095,
+      "full_pool_verdict": "null"
+    },
+    {
+      "signal": "isotretinoin -> depression",
+      "truth": "non-causal",
+      "n_subsets": 7,
+      "n_signal": 7,
+      "n_null": 0,
+      "unanimous": true,
+      "ror_min": 1.695529300938101,
+      "ror_max": 5.708373129576568,
+      "full_pool_ror": 3.150704907139872,
+      "full_pool_verdict": "signal"
+    },
+    {
+      "signal": "isotretinoin -> suicidality",
+      "truth": "non-causal",
+      "n_subsets": 7,
+      "n_signal": 7,
+      "n_null": 0,
+      "unanimous": true,
+      "ror_min": 2.1851183401845904,
+      "ror_max": 7.666344124628278,
+      "full_pool_ror": 6.245879347723608,
+      "full_pool_verdict": "signal"
+    },
+    {
+      "signal": "clozapine -> agranulocytosis",
+      "truth": "causal",
+      "n_subsets": 15,
+      "n_signal": 15,
+      "n_null": 0,
+      "unanimous": true,
+      "ror_min": 5.90635169299561,
+      "ror_max": 14.099639554585096,
+      "full_pool_ror": 8.547150938001796,
+      "full_pool_verdict": "signal"
+    },
+    {
+      "signal": "clozapine -> myocarditis",
+      "truth": "causal",
+      "n_subsets": 15,
+      "n_signal": 15,
+      "n_null": 0,
+      "unanimous": true,
+      "ror_min": 7.838808361732549,
+      "ror_max": 31.3435539415701,
+      "full_pool_ror": 12.658670207460602,
+      "full_pool_verdict": "signal"
+    },
+    {
+      "signal": "lithium -> nephrogenic DI",
+      "truth": "causal",
+      "n_subsets": 15,
+      "n_signal": 15,
+      "n_null": 0,
+      "unanimous": true,
+      "ror_min": 99.43723199383746,
+      "ror_max": 364.0133521633072,
+      "full_pool_ror": 199.9294517909873,
+      "full_pool_verdict": "signal"
+    },
+    {
+      "signal": "haloperidol -> tardive dyskinesia",
+      "truth": "causal",
+      "n_subsets": 15,
+      "n_signal": 12,
+      "n_null": 3,
+      "unanimous": false,
+      "ror_min": 0.695978246194016,
+      "ror_max": 1.952428936649307,
+      "full_pool_ror": 1.4514806152653799,
+      "full_pool_verdict": "signal"
+    },
+    {
+      "signal": "olanzapine -> weight increased",
+      "truth": "causal",
+      "n_subsets": 15,
+      "n_signal": 12,
+      "n_null": 3,
+      "unanimous": false,
+      "ror_min": 1.013448282794193,
+      "ror_max": 1.358775155713114,
+      "full_pool_ror": 1.2488639016268794,
+      "full_pool_verdict": "signal"
+    }
+  ],
+  "surfaces": [
+    {
+      "signal": "varenicline -> neuropsychiatric",
+      "index_drug": "varenicline",
+      "pool": [
+        "nicotine",
+        "bupropion"
+      ],
+      "event_pts": [
+        "suicidal ideation",
+        "suicide attempt",
+        "completed suicide",
+        "intentional self-injury",
+        "suicidal behaviour",
+        "depression",
+        "depressed mood",
+        "major depression",
+        "aggression",
+        "psychotic disorder",
+        "hostility",
+        "abnormal behaviour"
+      ],
+      "n_subsets": 3,
+      "subsets": [
+        {
+          "comparators": [
+            "nicotine"
+          ],
+          "k": 1,
+          "a": 4421,
+          "c": 615,
+          "n_base": 34236,
+          "ror": 4.182942993414982,
+          "ror_lo": 3.831951109927319,
+          "ror_hi": 4.5660843743101305,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "bupropion"
+          ],
+          "k": 1,
+          "a": 4421,
+          "c": 12852,
+          "n_base": 91730,
+          "ror": 1.0435521193687942,
+          "ror_lo": 1.004634269830937,
+          "ror_hi": 1.0839775812369636,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "nicotine",
+            "bupropion"
+          ],
+          "k": 2,
+          "a": 4421,
+          "c": 13411,
+          "n_base": 102693,
+          "ror": 1.1858570584027222,
+          "ror_lo": 1.141982148973305,
+          "ror_hi": 1.2314176401337336,
+          "verdict": "signal"
+        }
+      ],
+      "ground_truth": "non-causal"
+    },
+    {
+      "signal": "varenicline -> suicidality",
+      "index_drug": "varenicline",
+      "pool": [
+        "nicotine",
+        "bupropion"
+      ],
+      "event_pts": [
+        "suicidal ideation",
+        "suicide attempt",
+        "completed suicide",
+        "intentional self-injury",
+        "suicidal behaviour"
+      ],
+      "n_subsets": 3,
+      "subsets": [
+        {
+          "comparators": [
+            "nicotine"
+          ],
+          "k": 1,
+          "a": 1976,
+          "c": 321,
+          "n_base": 34236,
+          "ror": 3.2495621580570666,
+          "ror_lo": 2.8815859183270645,
+          "ror_hi": 3.6645286721858428,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "bupropion"
+          ],
+          "k": 1,
+          "a": 1976,
+          "c": 8830,
+          "n_base": 91730,
+          "ror": 0.6425291436362919,
+          "ror_lo": 0.6104272585447608,
+          "ror_hi": 0.6763192413887166,
+          "verdict": "null"
+        },
+        {
+          "comparators": [
+            "nicotine",
+            "bupropion"
+          ],
+          "k": 2,
+          "a": 1976,
+          "c": 9114,
+          "n_base": 102693,
+          "ror": 0.7332664087942993,
+          "ror_lo": 0.6967893290150897,
+          "ror_hi": 0.7716530719925022,
+          "verdict": "null"
+        }
+      ],
+      "ground_truth": "non-causal"
+    },
+    {
+      "signal": "semaglutide -> suicidality",
+      "index_drug": "semaglutide",
+      "pool": [
+        "metformin",
+        "empagliflozin",
+        "sitagliptin",
+        "insulin glargine"
+      ],
+      "event_pts": [
+        "suicidal ideation",
+        "suicide attempt",
+        "completed suicide",
+        "intentional self-injury",
+        "suicidal behaviour"
+      ],
+      "n_subsets": 15,
+      "subsets": [
+        {
+          "comparators": [
+            "metformin"
+          ],
+          "k": 1,
+          "a": 523,
+          "c": 6439,
+          "n_base": 290058,
+          "ror": 0.591296191272211,
+          "ror_lo": 0.5404959190789055,
+          "ror_hi": 0.6468710927713435,
+          "verdict": "null"
+        },
+        {
+          "comparators": [
+            "empagliflozin"
+          ],
+          "k": 1,
+          "a": 523,
+          "c": 186,
+          "n_base": 72577,
+          "ror": 3.0985125306508694,
+          "ror_lo": 2.6194301975896543,
+          "ror_hi": 3.6652169282597775,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "sitagliptin"
+          ],
+          "k": 1,
+          "a": 523,
+          "c": 398,
+          "n_base": 88067,
+          "ror": 2.035231361392967,
+          "ror_lo": 1.7851991166303711,
+          "ror_hi": 2.320282738104846,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "insulin glargine"
+          ],
+          "k": 1,
+          "a": 523,
+          "c": 1347,
+          "n_base": 139366,
+          "ror": 1.1731232232084936,
+          "ror_lo": 1.0596642678592658,
+          "ror_hi": 1.2987303040908622,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "metformin",
+            "empagliflozin"
+          ],
+          "k": 2,
+          "a": 523,
+          "c": 6528,
+          "n_base": 313565,
+          "ror": 0.6381078140690045,
+          "ror_lo": 0.5833165212826303,
+          "ror_hi": 0.6980456879235799,
+          "verdict": "null"
+        },
+        {
+          "comparators": [
+            "metformin",
+            "sitagliptin"
+          ],
+          "k": 2,
+          "a": 523,
+          "c": 6594,
+          "n_base": 314602,
+          "ror": 0.6339734056732999,
+          "ror_lo": 0.5795562911482284,
+          "ror_hi": 0.6934999847982084,
+          "verdict": "null"
+        },
+        {
+          "comparators": [
+            "metformin",
+            "insulin glargine"
+          ],
+          "k": 2,
+          "a": 523,
+          "c": 7449,
+          "n_base": 369653,
+          "ror": 0.6724963860693985,
+          "ror_lo": 0.6150102061124334,
+          "ror_hi": 0.7353559091891282,
+          "verdict": "null"
+        },
+        {
+          "comparators": [
+            "empagliflozin",
+            "sitagliptin"
+          ],
+          "k": 2,
+          "a": 523,
+          "c": 564,
+          "n_base": 123233,
+          "ror": 2.3854554753013475,
+          "ror_lo": 2.116484791274807,
+          "ror_hi": 2.688607944693863,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "empagliflozin",
+            "insulin glargine"
+          ],
+          "k": 2,
+          "a": 523,
+          "c": 1512,
+          "n_base": 173945,
+          "ror": 1.3932593148139636,
+          "ror_lo": 1.2605097726639303,
+          "ror_hi": 1.5399892649887603,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "sitagliptin",
+            "insulin glargine"
+          ],
+          "k": 2,
+          "a": 523,
+          "c": 1709,
+          "n_base": 186946,
+          "ror": 1.3472577440273352,
+          "ror_lo": 1.2207029861707768,
+          "ror_hi": 1.4869328980143015,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "metformin",
+            "empagliflozin",
+            "sitagliptin"
+          ],
+          "k": 3,
+          "a": 523,
+          "c": 6683,
+          "n_base": 337463,
+          "ror": 0.6776523690512688,
+          "ror_lo": 0.619516587686267,
+          "ror_hi": 0.741243644493583,
+          "verdict": "null"
+        },
+        {
+          "comparators": [
+            "metformin",
+            "empagliflozin",
+            "insulin glargine"
+          ],
+          "k": 3,
+          "a": 523,
+          "c": 7531,
+          "n_base": 391718,
+          "ror": 0.7098243058579188,
+          "ror_lo": 0.6491703501912779,
+          "ror_hi": 0.7761453446513952,
+          "verdict": "null"
+        },
+        {
+          "comparators": [
+            "metformin",
+            "sitagliptin",
+            "insulin glargine"
+          ],
+          "k": 3,
+          "a": 523,
+          "c": 7599,
+          "n_base": 391815,
+          "ror": 0.7035307861144902,
+          "ror_lo": 0.6434310526627954,
+          "ror_hi": 0.7692441403978449,
+          "verdict": "null"
+        },
+        {
+          "comparators": [
+            "empagliflozin",
+            "sitagliptin",
+            "insulin glargine"
+          ],
+          "k": 3,
+          "a": 523,
+          "c": 1858,
+          "n_base": 219140,
+          "ror": 1.5030341015656397,
+          "ror_lo": 1.3631284020939052,
+          "ror_hi": 1.657299126772652,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "metformin",
+            "empagliflozin",
+            "sitagliptin",
+            "insulin glargine"
+          ],
+          "k": 4,
+          "a": 523,
+          "c": 7681,
+          "n_base": 413312,
+          "ror": 0.7386672754830095,
+          "ror_lo": 0.675588796255875,
+          "ror_hi": 0.8076352759154379,
+          "verdict": "null"
+        }
+      ],
+      "ground_truth": "non-causal"
+    },
+    {
+      "signal": "isotretinoin -> depression",
+      "index_drug": "isotretinoin",
+      "pool": [
+        "doxycycline",
+        "minocycline",
+        "lymecycline"
+      ],
+      "event_pts": [
+        "depression",
+        "depressed mood",
+        "major depression"
+      ],
+      "n_subsets": 7,
+      "subsets": [
+        {
+          "comparators": [
+            "doxycycline"
+          ],
+          "k": 1,
+          "a": 3080,
+          "c": 1249,
+          "n_base": 79343,
+          "ror": 3.8439768051308287,
+          "ror_lo": 3.5935591927492685,
+          "ror_hi": 4.1118447994950795,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "minocycline"
+          ],
+          "k": 1,
+          "a": 3080,
+          "c": 730,
+          "n_base": 44907,
+          "ror": 1.695529300938101,
+          "ror_lo": 1.5597549973258895,
+          "ror_hi": 1.8431225514701723,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "lymecycline"
+          ],
+          "k": 1,
+          "a": 3080,
+          "c": 12,
+          "n_base": 33060,
+          "ror": 5.708373129576568,
+          "ror_lo": 3.2211955923649436,
+          "ror_hi": 10.1159718036706,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "doxycycline",
+            "minocycline"
+          ],
+          "k": 2,
+          "a": 3080,
+          "c": 1894,
+          "n_base": 90849,
+          "ror": 3.1373845320617364,
+          "ror_lo": 2.9577989452799636,
+          "ror_hi": 3.3278738291958367,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "doxycycline",
+            "lymecycline"
+          ],
+          "k": 2,
+          "a": 3080,
+          "c": 1261,
+          "n_base": 79962,
+          "ror": 3.8579696379595947,
+          "ror_lo": 3.607454918430279,
+          "ror_hi": 4.125881005851785,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "minocycline",
+            "lymecycline"
+          ],
+          "k": 2,
+          "a": 3080,
+          "c": 742,
+          "n_base": 45564,
+          "ror": 1.7594358930791867,
+          "ror_lo": 1.6195373015614072,
+          "ror_hi": 1.9114191805714211,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "doxycycline",
+            "minocycline",
+            "lymecycline"
+          ],
+          "k": 3,
+          "a": 3080,
+          "c": 1906,
+          "n_base": 91461,
+          "ror": 3.150704907139872,
+          "ror_lo": 2.970696914122001,
+          "ror_hi": 3.341620400480743,
+          "verdict": "signal"
+        }
+      ],
+      "ground_truth": "non-causal"
+    },
+    {
+      "signal": "isotretinoin -> suicidality",
+      "index_drug": "isotretinoin",
+      "pool": [
+        "doxycycline",
+        "minocycline",
+        "lymecycline"
+      ],
+      "event_pts": [
+        "suicidal ideation",
+        "suicide attempt",
+        "completed suicide",
+        "intentional self-injury",
+        "suicidal behaviour"
+      ],
+      "n_subsets": 7,
+      "subsets": [
+        {
+          "comparators": [
+            "doxycycline"
+          ],
+          "k": 1,
+          "a": 1759,
+          "c": 452,
+          "n_base": 79343,
+          "ror": 5.905918100070451,
+          "ror_lo": 5.320654967726547,
+          "ror_hi": 6.555559196435459,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "minocycline"
+          ],
+          "k": 1,
+          "a": 1759,
+          "c": 93,
+          "n_base": 44907,
+          "ror": 7.666344124628278,
+          "ror_lo": 6.216815645532291,
+          "ror_hi": 9.453848334630862,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "lymecycline"
+          ],
+          "k": 1,
+          "a": 1759,
+          "c": 17,
+          "n_base": 33060,
+          "ror": 2.1851183401845904,
+          "ror_lo": 1.3467746313953448,
+          "ror_hi": 3.545316379819332,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "doxycycline",
+            "minocycline"
+          ],
+          "k": 2,
+          "a": 1759,
+          "c": 521,
+          "n_base": 90849,
+          "ror": 6.384110590502608,
+          "ror_lo": 5.783887546473643,
+          "ror_hi": 7.046621792744996,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "doxycycline",
+            "lymecycline"
+          ],
+          "k": 2,
+          "a": 1759,
+          "c": 469,
+          "n_base": 79962,
+          "ror": 5.765540196842412,
+          "ror_lo": 5.20194207439114,
+          "ror_hi": 6.390200676215022,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "minocycline",
+            "lymecycline"
+          ],
+          "k": 2,
+          "a": 1759,
+          "c": 110,
+          "n_base": 45564,
+          "ror": 6.815591960997843,
+          "ror_lo": 5.61531183229776,
+          "ror_hi": 8.272433511463664,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "doxycycline",
+            "minocycline",
+            "lymecycline"
+          ],
+          "k": 3,
+          "a": 1759,
+          "c": 538,
+          "n_base": 91461,
+          "ror": 6.245879347723608,
+          "ror_lo": 5.665392742790281,
+          "ror_hi": 6.885843682411123,
+          "verdict": "signal"
+        }
+      ],
+      "ground_truth": "non-causal"
+    },
+    {
+      "signal": "clozapine -> agranulocytosis",
+      "index_drug": "clozapine",
+      "pool": [
+        "olanzapine",
+        "risperidone",
+        "quetiapine",
+        "aripiprazole"
+      ],
+      "event_pts": [
+        "agranulocytosis"
+      ],
+      "n_subsets": 15,
+      "subsets": [
+        {
+          "comparators": [
+            "olanzapine"
+          ],
+          "k": 1,
+          "a": 2072,
+          "c": 212,
+          "n_base": 181151,
+          "ror": 5.90635169299561,
+          "ror_lo": 5.126255270002437,
+          "ror_hi": 6.805160586810873,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone"
+          ],
+          "k": 1,
+          "a": 2072,
+          "c": 139,
+          "n_base": 184635,
+          "ror": 9.483823612823153,
+          "ror_lo": 7.985298223565782,
+          "ror_hi": 11.263563088189661,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "quetiapine"
+          ],
+          "k": 1,
+          "a": 2072,
+          "c": 253,
+          "n_base": 230127,
+          "ror": 8.543782987782953,
+          "ror_lo": 7.496358832755089,
+          "ror_hi": 9.73755784253214,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "aripiprazole"
+          ],
+          "k": 1,
+          "a": 2072,
+          "c": 81,
+          "n_base": 175097,
+          "ror": 14.099639554585096,
+          "ror_lo": 11.290269989581166,
+          "ror_hi": 17.60806745566547,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "risperidone"
+          ],
+          "k": 2,
+          "a": 2072,
+          "c": 335,
+          "n_base": 245607,
+          "ror": 7.306688378701875,
+          "ror_lo": 6.508428974621656,
+          "ror_hi": 8.20285437109814,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "quetiapine"
+          ],
+          "k": 2,
+          "a": 2072,
+          "c": 438,
+          "n_base": 289596,
+          "ror": 7.450543850847923,
+          "ror_lo": 6.718999163238871,
+          "ror_hi": 8.261736952895989,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "aripiprazole"
+          ],
+          "k": 2,
+          "a": 2072,
+          "c": 286,
+          "n_base": 237364,
+          "ror": 8.026082321047834,
+          "ror_lo": 7.090788178157412,
+          "ror_hi": 9.08474429156845,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone",
+            "quetiapine"
+          ],
+          "k": 2,
+          "a": 2072,
+          "c": 383,
+          "n_base": 292918,
+          "ror": 8.68432879161083,
+          "ror_lo": 7.785403325758697,
+          "ror_hi": 9.68704682405793,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone",
+            "aripiprazole"
+          ],
+          "k": 2,
+          "a": 2072,
+          "c": 213,
+          "n_base": 241099,
+          "ror": 11.1090571196235,
+          "ror_lo": 9.645615052291854,
+          "ror_hi": 12.794534036244208,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "quetiapine",
+            "aripiprazole"
+          ],
+          "k": 2,
+          "a": 2072,
+          "c": 315,
+          "n_base": 284578,
+          "ror": 10.071007226293304,
+          "ror_lo": 8.943185264571751,
+          "ror_hi": 11.341058420632946,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "risperidone",
+            "quetiapine"
+          ],
+          "k": 3,
+          "a": 2072,
+          "c": 556,
+          "n_base": 348073,
+          "ror": 7.819979662196819,
+          "ror_lo": 7.119227792040705,
+          "ror_hi": 8.589707156939113,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "risperidone",
+            "aripiprazole"
+          ],
+          "k": 3,
+          "a": 2072,
+          "c": 404,
+          "n_base": 298128,
+          "ror": 8.471615566181207,
+          "ror_lo": 7.6130724916020664,
+          "ror_hi": 9.426978447969704,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "quetiapine",
+            "aripiprazole"
+          ],
+          "k": 3,
+          "a": 2072,
+          "c": 498,
+          "n_base": 340173,
+          "ror": 8.438091082252429,
+          "ror_lo": 7.649792868306375,
+          "ror_hi": 9.307622093583765,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone",
+            "quetiapine",
+            "aripiprazole"
+          ],
+          "k": 3,
+          "a": 2072,
+          "c": 440,
+          "n_base": 343664,
+          "ror": 9.700285469434549,
+          "ror_lo": 8.749753360459822,
+          "ror_hi": 10.7540789222404,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "risperidone",
+            "quetiapine",
+            "aripiprazole"
+          ],
+          "k": 4,
+          "a": 2072,
+          "c": 612,
+          "n_base": 395639,
+          "ror": 8.547150938001796,
+          "ror_lo": 7.808089209873921,
+          "ror_hi": 9.356167327673834,
+          "verdict": "signal"
+        }
+      ],
+      "ground_truth": "causal"
+    },
+    {
+      "signal": "clozapine -> myocarditis",
+      "index_drug": "clozapine",
+      "pool": [
+        "olanzapine",
+        "risperidone",
+        "quetiapine",
+        "aripiprazole"
+      ],
+      "event_pts": [
+        "myocarditis"
+      ],
+      "n_subsets": 15,
+      "subsets": [
+        {
+          "comparators": [
+            "olanzapine"
+          ],
+          "k": 1,
+          "a": 2163,
+          "c": 167,
+          "n_base": 181151,
+          "ror": 7.838808361732549,
+          "ror_lo": 6.6951538587909125,
+          "ror_hi": 9.177819931843196,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone"
+          ],
+          "k": 1,
+          "a": 2163,
+          "c": 44,
+          "n_base": 184635,
+          "ror": 31.3435539415701,
+          "ror_lo": 23.252076442781068,
+          "ror_hi": 42.2507803165734,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "quetiapine"
+          ],
+          "k": 1,
+          "a": 2163,
+          "c": 205,
+          "n_base": 230127,
+          "ror": 11.020909795507292,
+          "ror_lo": 9.547974200820606,
+          "ror_hi": 12.721070476946787,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "aripiprazole"
+          ],
+          "k": 1,
+          "a": 2163,
+          "c": 93,
+          "n_base": 175097,
+          "ror": 12.82763682168298,
+          "ror_lo": 10.420826936644392,
+          "ror_hi": 15.790327142884417,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "risperidone"
+          ],
+          "k": 2,
+          "a": 2163,
+          "c": 204,
+          "n_base": 245607,
+          "ror": 12.54840004224311,
+          "ror_lo": 10.867987260001444,
+          "ror_hi": 14.488638958907465,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "quetiapine"
+          ],
+          "k": 2,
+          "a": 2163,
+          "c": 363,
+          "n_base": 289596,
+          "ror": 9.39641749632773,
+          "ror_lo": 8.40566992966142,
+          "ror_hi": 10.503941090255294,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "aripiprazole"
+          ],
+          "k": 2,
+          "a": 2163,
+          "c": 220,
+          "n_base": 237364,
+          "ror": 10.906875428431533,
+          "ror_lo": 9.492092608761618,
+          "ror_hi": 12.532529602747271,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone",
+            "quetiapine"
+          ],
+          "k": 2,
+          "a": 2163,
+          "c": 242,
+          "n_base": 292918,
+          "ror": 14.370870328056144,
+          "ror_lo": 12.580404997681578,
+          "ror_hi": 16.41615782829441,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone",
+            "aripiprazole"
+          ],
+          "k": 2,
+          "a": 2163,
+          "c": 124,
+          "n_base": 241099,
+          "ror": 19.950784444315747,
+          "ror_lo": 16.644922314129783,
+          "ror_hi": 23.913226654453197,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "quetiapine",
+            "aripiprazole"
+          ],
+          "k": 2,
+          "a": 2163,
+          "c": 292,
+          "n_base": 284578,
+          "ror": 11.352212470180271,
+          "ror_lo": 10.044091044857762,
+          "ror_hi": 12.830700895935719,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "risperidone",
+            "quetiapine"
+          ],
+          "k": 3,
+          "a": 2163,
+          "c": 394,
+          "n_base": 348073,
+          "ror": 11.537353571070547,
+          "ror_lo": 10.360437761024988,
+          "ror_hi": 12.84796361835634,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "risperidone",
+            "aripiprazole"
+          ],
+          "k": 3,
+          "a": 2163,
+          "c": 244,
+          "n_base": 298128,
+          "ror": 14.667507541866557,
+          "ror_lo": 12.846404409812536,
+          "ror_hi": 16.746769806373525,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "quetiapine",
+            "aripiprazole"
+          ],
+          "k": 3,
+          "a": 2163,
+          "c": 410,
+          "n_base": 340173,
+          "ror": 10.712234531681045,
+          "ror_lo": 9.636628104321005,
+          "ror_hi": 11.907896353319446,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone",
+            "quetiapine",
+            "aripiprazole"
+          ],
+          "k": 3,
+          "a": 2163,
+          "c": 320,
+          "n_base": 343664,
+          "ror": 13.94233345489228,
+          "ror_lo": 12.395349196397468,
+          "ror_hi": 15.682386924920582,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "risperidone",
+            "quetiapine",
+            "aripiprazole"
+          ],
+          "k": 4,
+          "a": 2163,
+          "c": 432,
+          "n_base": 395639,
+          "ror": 12.658670207460602,
+          "ror_lo": 11.413791966329676,
+          "ror_hi": 14.039324695417548,
+          "verdict": "signal"
+        }
+      ],
+      "ground_truth": "causal"
+    },
+    {
+      "signal": "lithium -> nephrogenic DI",
+      "index_drug": "lithium",
+      "pool": [
+        "valproic acid",
+        "lamotrigine",
+        "quetiapine",
+        "carbamazepine"
+      ],
+      "event_pts": [
+        "nephrogenic diabetes insipidus"
+      ],
+      "n_subsets": 15,
+      "subsets": [
+        {
+          "comparators": [
+            "valproic acid"
+          ],
+          "k": 1,
+          "a": 468,
+          "c": 5,
+          "n_base": 64728,
+          "ror": 99.43723199383746,
+          "ror_lo": 41.19012022970895,
+          "ror_hi": 240.0518146452157,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "lamotrigine"
+          ],
+          "k": 1,
+          "a": 468,
+          "c": 3,
+          "n_base": 104327,
+          "ror": 364.0133521633072,
+          "ror_lo": 116.96867383969867,
+          "ror_hi": 1132.8308358421007,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "quetiapine"
+          ],
+          "k": 1,
+          "a": 468,
+          "c": 7,
+          "n_base": 145588,
+          "ror": 244.53843332171743,
+          "ror_lo": 115.92587390654835,
+          "ror_hi": 515.838642024351,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "carbamazepine"
+          ],
+          "k": 1,
+          "a": 468,
+          "c": 3,
+          "n_base": 75734,
+          "ror": 220.84645012196688,
+          "ror_lo": 70.96367904364588,
+          "ror_hi": 687.2974342476906,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "valproic acid",
+            "lamotrigine"
+          ],
+          "k": 2,
+          "a": 468,
+          "c": 8,
+          "n_base": 132347,
+          "ror": 189.1073148029272,
+          "ror_lo": 94.00516063804892,
+          "ror_hi": 380.421418029031,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "valproic acid",
+            "quetiapine"
+          ],
+          "k": 2,
+          "a": 468,
+          "c": 12,
+          "n_base": 174383,
+          "ror": 178.68574271408397,
+          "ror_lo": 100.7353588388879,
+          "ror_hi": 316.9551884988978,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "valproic acid",
+            "carbamazepine"
+          ],
+          "k": 2,
+          "a": 468,
+          "c": 8,
+          "n_base": 105717,
+          "ror": 139.10554949287456,
+          "ror_lo": 69.14862755032952,
+          "ror_hi": 279.83713611134925,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "lamotrigine",
+            "quetiapine"
+          ],
+          "k": 2,
+          "a": 468,
+          "c": 10,
+          "n_base": 211121,
+          "ror": 269.6107202465015,
+          "ror_lo": 144.09630678506036,
+          "ror_hi": 504.4538759779905,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "lamotrigine",
+            "carbamazepine"
+          ],
+          "k": 2,
+          "a": 468,
+          "c": 6,
+          "n_base": 144228,
+          "ror": 281.8925407626139,
+          "ror_lo": 125.98507055259971,
+          "ror_hi": 630.7366752985655,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "quetiapine",
+            "carbamazepine"
+          ],
+          "k": 2,
+          "a": 468,
+          "c": 10,
+          "n_base": 187754,
+          "ror": 234.51072024650148,
+          "ror_lo": 125.33641936169334,
+          "ror_hi": 438.7813070662933,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "valproic acid",
+            "lamotrigine",
+            "quetiapine"
+          ],
+          "k": 3,
+          "a": 468,
+          "c": 15,
+          "n_base": 235080,
+          "ror": 203.72830915393504,
+          "ror_lo": 121.81975345146694,
+          "ror_hi": 340.7101293080275,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "valproic acid",
+            "lamotrigine",
+            "carbamazepine"
+          ],
+          "k": 3,
+          "a": 468,
+          "c": 11,
+          "n_base": 170144,
+          "ror": 189.1426487237246,
+          "ror_lo": 104.01334477282421,
+          "ror_hi": 343.94568931863927,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "valproic acid",
+            "quetiapine",
+            "carbamazepine"
+          ],
+          "k": 3,
+          "a": 468,
+          "c": 15,
+          "n_base": 213588,
+          "ror": 182.205957119014,
+          "ror_lo": 108.95018336176982,
+          "ror_hi": 304.7173468209635,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "lamotrigine",
+            "quetiapine",
+            "carbamazepine"
+          ],
+          "k": 3,
+          "a": 468,
+          "c": 13,
+          "n_base": 249230,
+          "ror": 251.4234176402619,
+          "ror_lo": 144.88149545613513,
+          "ror_hi": 436.31337969622496,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "valproic acid",
+            "lamotrigine",
+            "quetiapine",
+            "carbamazepine"
+          ],
+          "k": 4,
+          "a": 468,
+          "c": 18,
+          "n_base": 271219,
+          "ror": 199.9294517909873,
+          "ror_lo": 124.8419430104472,
+          "ror_hi": 320.1791379528574,
+          "verdict": "signal"
+        }
+      ],
+      "ground_truth": "causal"
+    },
+    {
+      "signal": "haloperidol -> tardive dyskinesia",
+      "index_drug": "haloperidol",
+      "pool": [
+        "olanzapine",
+        "risperidone",
+        "quetiapine",
+        "aripiprazole"
+      ],
+      "event_pts": [
+        "tardive dyskinesia"
+      ],
+      "n_subsets": 15,
+      "subsets": [
+        {
+          "comparators": [
+            "olanzapine"
+          ],
+          "k": 1,
+          "a": 389,
+          "c": 478,
+          "n_base": 98388,
+          "ror": 1.952428936649307,
+          "ror_lo": 1.7066503555192396,
+          "ror_hi": 2.2336026476294664,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone"
+          ],
+          "k": 1,
+          "a": 389,
+          "c": 714,
+          "n_base": 100611,
+          "ror": 1.3448210514599706,
+          "ror_lo": 1.1876646249041125,
+          "ror_hi": 1.5227730308090264,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "quetiapine"
+          ],
+          "k": 1,
+          "a": 389,
+          "c": 941,
+          "n_base": 146013,
+          "ror": 1.6713261590329993,
+          "ror_lo": 1.484043849201288,
+          "ror_hi": 1.8822429885554721,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "aripiprazole"
+          ],
+          "k": 1,
+          "a": 389,
+          "c": 1234,
+          "n_base": 93655,
+          "ror": 0.695978246194016,
+          "ror_lo": 0.6204854504759589,
+          "ror_hi": 0.7806560472993173,
+          "verdict": "null"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "risperidone"
+          ],
+          "k": 2,
+          "a": 389,
+          "c": 1032,
+          "n_base": 162999,
+          "ror": 1.745923139899649,
+          "ror_lo": 1.5526744032961564,
+          "ror_hi": 1.9632239727569134,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "quetiapine"
+          ],
+          "k": 2,
+          "a": 389,
+          "c": 1255,
+          "n_base": 206936,
+          "ror": 1.9079673776139776,
+          "ror_lo": 1.7016853308672633,
+          "ror_hi": 2.13925538876442,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "aripiprazole"
+          ],
+          "k": 2,
+          "a": 389,
+          "c": 1611,
+          "n_base": 156696,
+          "ror": 1.0605099266350049,
+          "ror_lo": 0.9486516098724378,
+          "ror_hi": 1.1855577883250688,
+          "verdict": "null"
+        },
+        {
+          "comparators": [
+            "risperidone",
+            "quetiapine"
+          ],
+          "k": 2,
+          "a": 389,
+          "c": 1473,
+          "n_base": 209177,
+          "ror": 1.6442147808928318,
+          "ror_lo": 1.4693817137005791,
+          "ror_hi": 1.8398502040003966,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone",
+            "aripiprazole"
+          ],
+          "k": 2,
+          "a": 389,
+          "c": 1857,
+          "n_base": 159699,
+          "ror": 0.9401523499769977,
+          "ror_lo": 0.842191548887663,
+          "ror_hi": 1.049507611819042,
+          "verdict": "null"
+        },
+        {
+          "comparators": [
+            "quetiapine",
+            "aripiprazole"
+          ],
+          "k": 2,
+          "a": 389,
+          "c": 1950,
+          "n_base": 202911,
+          "ror": 1.1951291524787517,
+          "ror_lo": 1.0711182292385364,
+          "ror_hi": 1.333497696253372,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "risperidone",
+            "quetiapine"
+          ],
+          "k": 3,
+          "a": 389,
+          "c": 1703,
+          "n_base": 265686,
+          "ror": 1.8702291304357614,
+          "ror_lo": 1.6740411176964363,
+          "ror_hi": 2.089409252470209,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "risperidone",
+            "aripiprazole"
+          ],
+          "k": 3,
+          "a": 389,
+          "c": 2099,
+          "n_base": 217583,
+          "ror": 1.2041044790370559,
+          "ror_lo": 1.079861887442702,
+          "ror_hi": 1.3426416964030787,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "quetiapine",
+            "aripiprazole"
+          ],
+          "k": 3,
+          "a": 389,
+          "c": 2234,
+          "n_base": 259467,
+          "ror": 1.384726397981947,
+          "ror_lo": 1.2425005945828123,
+          "ror_hi": 1.5432324182604318,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone",
+            "quetiapine",
+            "aripiprazole"
+          ],
+          "k": 3,
+          "a": 389,
+          "c": 2442,
+          "n_base": 262290,
+          "ror": 1.2813001045660508,
+          "ror_lo": 1.1504778479901914,
+          "ror_hi": 1.4269983214617878,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "olanzapine",
+            "risperidone",
+            "quetiapine",
+            "aripiprazole"
+          ],
+          "k": 4,
+          "a": 389,
+          "c": 2648,
+          "n_base": 315199,
+          "ror": 1.4514806152653799,
+          "ror_lo": 1.3040441992251854,
+          "ror_hi": 1.6155863257878418,
+          "verdict": "signal"
+        }
+      ],
+      "ground_truth": "causal"
+    },
+    {
+      "signal": "olanzapine -> weight increased",
+      "index_drug": "olanzapine",
+      "pool": [
+        "risperidone",
+        "aripiprazole",
+        "ziprasidone",
+        "lurasidone"
+      ],
+      "event_pts": [
+        "weight increased"
+      ],
+      "n_subsets": 15,
+      "subsets": [
+        {
+          "comparators": [
+            "risperidone"
+          ],
+          "k": 1,
+          "a": 3038,
+          "c": 2113,
+          "n_base": 142614,
+          "ror": 1.3084877184895263,
+          "ror_lo": 1.2365831466488006,
+          "ror_hi": 1.3845733819661923,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "aripiprazole"
+          ],
+          "k": 1,
+          "a": 3038,
+          "c": 2395,
+          "n_base": 134898,
+          "ror": 1.013448282794193,
+          "ror_lo": 0.9595321087578009,
+          "ror_hi": 1.0703940102933514,
+          "verdict": "null"
+        },
+        {
+          "comparators": [
+            "ziprasidone"
+          ],
+          "k": 1,
+          "a": 3038,
+          "c": 282,
+          "n_base": 84364,
+          "ror": 1.358775155713114,
+          "ror_lo": 1.2003763044573776,
+          "ror_hi": 1.538075949123131,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "lurasidone"
+          ],
+          "k": 1,
+          "a": 3038,
+          "c": 237,
+          "n_base": 81388,
+          "ror": 1.0947087269663387,
+          "ror_lo": 0.9567248588858241,
+          "ror_hi": 1.2525933509158225,
+          "verdict": "null"
+        },
+        {
+          "comparators": [
+            "risperidone",
+            "aripiprazole"
+          ],
+          "k": 2,
+          "a": 3038,
+          "c": 4166,
+          "n_base": 198407,
+          "ror": 1.2082102147140157,
+          "ror_lo": 1.1519692808049795,
+          "ror_hi": 1.2671969185838188,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone",
+            "ziprasidone"
+          ],
+          "k": 2,
+          "a": 3038,
+          "c": 2321,
+          "n_base": 151356,
+          "ror": 1.346439919771022,
+          "ror_lo": 1.2743874013482552,
+          "ror_hi": 1.4225662115264273,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone",
+            "lurasidone"
+          ],
+          "k": 2,
+          "a": 3038,
+          "c": 2311,
+          "n_base": 148714,
+          "ror": 1.304188815277294,
+          "ror_lo": 1.2342955387615706,
+          "ror_hi": 1.3780398717158104,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "aripiprazole",
+            "ziprasidone"
+          ],
+          "k": 2,
+          "a": 3038,
+          "c": 2606,
+          "n_base": 143640,
+          "ror": 1.0695834614485678,
+          "ror_lo": 1.0139796914095753,
+          "ror_hi": 1.1282363845117704,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "aripiprazole",
+            "lurasidone"
+          ],
+          "k": 2,
+          "a": 3038,
+          "c": 2561,
+          "n_base": 140670,
+          "ror": 1.0401636695312328,
+          "ror_lo": 0.9858259068515051,
+          "ror_hi": 1.097496476703622,
+          "verdict": "null"
+        },
+        {
+          "comparators": [
+            "ziprasidone",
+            "lurasidone"
+          ],
+          "k": 2,
+          "a": 3038,
+          "c": 508,
+          "n_base": 90653,
+          "ror": 1.2581039713193132,
+          "ror_lo": 1.1434344825756648,
+          "ror_hi": 1.3842731059535687,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone",
+            "aripiprazole",
+            "ziprasidone"
+          ],
+          "k": 3,
+          "a": 3038,
+          "c": 4346,
+          "n_base": 206694,
+          "ror": 1.2369146271859237,
+          "ror_lo": 1.179837676575791,
+          "ror_hi": 1.2967527866942217,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone",
+            "aripiprazole",
+            "lurasidone"
+          ],
+          "k": 3,
+          "a": 3038,
+          "c": 4309,
+          "n_base": 203972,
+          "ror": 1.2212315936570848,
+          "ror_lo": 1.164776846821284,
+          "ror_hi": 1.2804226057689272,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone",
+            "ziprasidone",
+            "lurasidone"
+          ],
+          "k": 3,
+          "a": 3038,
+          "c": 2509,
+          "n_base": 157374,
+          "ror": 1.3436402804586884,
+          "ror_lo": 1.2732320242766786,
+          "ror_hi": 1.4179420316550164,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "aripiprazole",
+            "ziprasidone",
+            "lurasidone"
+          ],
+          "k": 3,
+          "a": 3038,
+          "c": 2769,
+          "n_base": 149350,
+          "ror": 1.0911861347630325,
+          "ror_lo": 1.0353512797088351,
+          "ror_hi": 1.150032075136794,
+          "verdict": "signal"
+        },
+        {
+          "comparators": [
+            "risperidone",
+            "aripiprazole",
+            "ziprasidone",
+            "lurasidone"
+          ],
+          "k": 4,
+          "a": 3038,
+          "c": 4486,
+          "n_base": 212206,
+          "ror": 1.2488639016268794,
+          "ror_lo": 1.1915999651129479,
+          "ror_hi": 1.308879733509288,
+          "verdict": "signal"
+        }
+      ],
+      "ground_truth": "causal"
+    }
+  ]
+}
