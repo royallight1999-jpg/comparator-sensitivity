@@ -14,7 +14,7 @@ header-includes:
 ---
 
 \begin{center}
-Al-Masa for Software and Digital Solutions, Tripoli, Libya\\
+Independent researcher\\
 ORCID: 0009-0006-0682-8011\\
 Correspondence: najiebtarhouni@gmail.com
 \end{center}
@@ -444,7 +444,8 @@ drug adverse event endpoint (`https://api.fda.gov/drug/event.json`). No
 restricted, licensed or privately held data were used. Complete analysis code,
 the full result set, the control suite and cached API responses sufficient to
 reproduce every number and figure in this manuscript without further network
-access are available at https://github.com/royallight1999-jpg/comparator-sensitivity.
+access are available at https://github.com/royallight1999-jpg/comparator-sensitivity
+and archived on Zenodo (https://doi.org/10.5281/zenodo.25190351).
 
 ## Use of artificial intelligence
 

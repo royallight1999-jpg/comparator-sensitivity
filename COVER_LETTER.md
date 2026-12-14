@@ -1,6 +1,5 @@
 Najieb Tarhouni
-Al-Masa for Software and Digital Solutions
-Tripoli, Libya
+Independent researcher
 najiebtarhouni@gmail.com
 ORCID 0009-0006-0682-8011
 
@@ -52,7 +51,8 @@ The work uses only public data. Every number and figure can be reproduced from
 the openFDA public endpoint with no application, registration or key, and the
 deposited repository includes an archive of all 1357 interface responses used,
 so the entire analysis re-runs with no network access at all. The repository is
-at https://github.com/royallight1999-jpg/comparator-sensitivity and a completed
+at https://github.com/royallight1999-jpg/comparator-sensitivity, archived on
+Zenodo as https://doi.org/10.5281/zenodo.25190351, and a completed
 READUS-PV checklist accompanies the submission as Electronic Supplementary
 Material.
 

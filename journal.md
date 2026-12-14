@@ -14,7 +14,7 @@ header-includes:
 ---
 
 \begin{center}
-Al-Masa for Software and Digital Solutions, Tripoli, Libya\\
+Independent researcher\\
 ORCID: 0009-0006-0682-8011\\
 Correspondence: najiebtarhouni@gmail.com
 \end{center}
@@ -204,7 +204,8 @@ This study follows the READUS-PV reporting guideline [3, 4]; a completed
 checklist is provided as Electronic Supplementary Material. Analysis code, the
 complete result set, a control suite and an archive of all 1357 openFDA
 responses used are deposited at
-`https://github.com/royallight1999-jpg/comparator-sensitivity`. Re-running
+`https://github.com/royallight1999-jpg/comparator-sensitivity` and archived
+on Zenodo (`https://doi.org/10.5281/zenodo.25190351`). Re-running
 reproduces every number and figure in this manuscript with no network access.
 
 # 3 Results
@@ -407,10 +408,11 @@ de-identified data does not constitute human subjects research.
 **Availability of data and material.** All data are public and were obtained
 from the openFDA drug adverse event endpoint. The complete result set and an
 archive of all 1357 interface responses used are deposited at
-`https://github.com/royallight1999-jpg/comparator-sensitivity`.
+`https://github.com/royallight1999-jpg/comparator-sensitivity` and archived
+on Zenodo (`https://doi.org/10.5281/zenodo.25190351`).
 
 **Code availability.** All analysis code is deposited at the same repository
-under an MIT licence.
+under an MIT licence and archived on Zenodo (`https://doi.org/10.5281/zenodo.25190351`).
 
 **Author contributions.** NT conceived the study, designed the analysis,
 selected the signal panel, ground-truth labels and comparator pools, wrote the
