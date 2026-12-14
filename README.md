@@ -91,8 +91,9 @@ hypothesis-generating; write-ups should follow READUS-PV.
 
 ## Citation
 
-Tarhouni N. *Comparator choice, not data, decides most matched
-disproportionality verdicts.* Preprint, 2026.
+Tarhouni N. *Below a reporting odds ratio of 2, matched disproportionality verdicts are decided by comparator choice: an analysis of 44 signals in the FDA Adverse Event Reporting System.* 2026. Code, data and manuscript archived on Zenodo:
+https://doi.org/10.5281/zenodo.25190351
+
 
 Analysis design, code and drafting were carried out with AI assistance
 (Claude Opus 5 and Claude Opus 5.5, Anthropic). The author specified the

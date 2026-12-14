@@ -1,7 +1,7 @@
 # Below a reporting odds ratio of 2, matched disproportionality verdicts are decided by comparator choice
 
 **Najieb Tarhouni**
-Al-Masa for Software and Digital Solutions, Tripoli, Libya
+Independent researcher
 *Correspondence: najiebtarhouni@gmail.com*
 
 ---
@@ -386,7 +386,7 @@ separation.
 ## Data and code availability
 
 All data are public. Analysis code, cached results and the control suite:
-https://github.com/royallight1999-jpg/comparator-sensitivity. Re-running reproduces every figure.
+https://github.com/royallight1999-jpg/comparator-sensitivity (archived on Zenodo: https://doi.org/10.5281/zenodo.25190351). Re-running reproduces every figure.
 
 ## Acknowledgements
 
