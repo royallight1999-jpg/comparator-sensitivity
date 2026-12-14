@@ -2,7 +2,7 @@
 
 **Najieb Tarhouni**
 Al-Masa for Software and Digital Solutions, Tripoli, Libya
-*Correspondence: [email]*
+*Correspondence: najiebtarhouni@gmail.com*
 
 ---
 

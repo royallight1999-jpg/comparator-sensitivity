@@ -1,7 +1,7 @@
 ---
 title: "Below a reporting odds ratio of 2, matched disproportionality verdicts are decided by comparator choice"
 author: "Najieb Tarhouni"
-date: "30 November 2026"
+date: "5 December 2026"
 geometry: a4paper, margin=2.4cm
 fontsize: 11pt
 linestretch: 1.15
@@ -16,7 +16,7 @@ header-includes:
 \begin{center}
 Al-Masa for Software and Digital Solutions, Tripoli, Libya\\
 ORCID: 0009-0006-0682-8011\\
-Correspondence: EMAIL
+Correspondence: najiebtarhouni@gmail.com
 \end{center}
 
 \vspace{4mm}

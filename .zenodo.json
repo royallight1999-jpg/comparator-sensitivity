@@ -1,0 +1,33 @@
+{
+  "title": "Below a reporting odds ratio of 2, matched disproportionality verdicts are decided by comparator choice: an analysis of 44 signals in the FDA Adverse Event Reporting System - code, data and manuscript",
+  "description": "<p>Reproducible code, full result set and manuscript for a methodological audit of indication-matched active comparators in disproportionality analysis of spontaneous adverse-event reports.</p><p>Enumerating every non-empty comparator subset for 44 drug-event signals (580 matched analyses) on the FDA Adverse Event Reporting System via the openFDA public API, comparator choice alone moves the reporting odds ratio by a median factor of 1.97 and reverses the signal/null verdict in 15 of 44 signals. Reversal is governed by effect size, not precision: of 22 signals with a geometric-mean matched ROR at or above 2.0 none reversed, while 15 of 22 below 2.0 did.</p><p>The deposit includes an archive of all 1357 openFDA API responses used, so every published number and figure can be reproduced with no network access.</p>",
+  "upload_type": "software",
+  "license": "mit",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Tarhouni, Najieb",
+      "affiliation": "Al-Masa for Software and Digital Solutions, Tripoli, Libya",
+      "orcid": "0009-0006-0682-8011"
+    }
+  ],
+  "keywords": [
+    "pharmacovigilance",
+    "disproportionality analysis",
+    "reporting odds ratio",
+    "FAERS",
+    "openFDA",
+    "active comparator",
+    "confounding by indication",
+    "reproducibility",
+    "signal detection",
+    "READUS-PV"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/royallight1999-jpg/comparator-sensitivity",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

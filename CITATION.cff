@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+type: software
+title: "Below a reporting odds ratio of 2, matched disproportionality verdicts are decided by comparator choice: an analysis of 44 signals in the FDA Adverse Event Reporting System"
+abstract: >-
+  Reproducible code and results for a methodological audit of
+  indication-matched active comparators in disproportionality analysis of
+  spontaneous adverse-event reports. Enumerates every defensible comparator
+  subset for 44 drug-event signals (580 matched analyses) on FAERS via the
+  openFDA public API, and shows that comparator choice alone reverses the
+  verdict in 15 of 44 signals, governed by effect size rather than precision.
+authors:
+  - family-names: Tarhouni
+    given-names: Najieb
+    orcid: "https://orcid.org/0009-0006-0682-8011"
+    affiliation: "Al-Masa for Software and Digital Solutions, Tripoli, Libya"
+repository-code: "https://github.com/royallight1999-jpg/comparator-sensitivity"
+license: MIT
+keywords:
+  - pharmacovigilance
+  - disproportionality analysis
+  - reporting odds ratio
+  - FAERS
+  - openFDA
+  - active comparator
+  - reproducibility
